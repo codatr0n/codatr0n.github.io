@@ -1,0 +1,26 @@
+{
+    "email": "📧 hello@erikmk.dk",
+    "preferredContact": "✉️ email",
+    "social": [
+        {
+            "platform": "💼 LinkedIn",
+            "username": "erik-mk",
+            "url": "https://www.linkedin.com/in/erik-mk/",
+            "primary": true
+        },
+        {
+            "platform": "💻 GitHub",
+            "username": "codatr0n",
+            "url": "https://github.com/codatr0n/",
+            "primary": true
+        }
+    ],
+    "availability": {
+        "openToWork": "✨ if interesting opportunities arise",
+        "responseTime": "⏱️ 24-48 hours",
+        "preferredMethods": [
+            "💼 linkedin",
+            "📧 email"
+        ]
+    }
+}

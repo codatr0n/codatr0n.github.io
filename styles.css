@@ -1,0 +1,595 @@
+/* ===================================
+   Snazzy Terminal Theme Styles
+   =================================== */
+
+/* Snazzy Color Palette */
+:root {
+  /* Background & Foreground */
+  --snazzy-bg: #282a36;
+  --snazzy-fg: #eff0eb;
+  --snazzy-current-line: #44475a;
+  --snazzy-selection: #3e4452;
+
+  /* ANSI Colors - Normal */
+  --snazzy-black: #282a36;
+  --snazzy-red: #ff5c57;
+  --snazzy-green: #5af78e;
+  --snazzy-yellow: #f3f99d;
+  --snazzy-blue: #57c7ff;
+  --snazzy-magenta: #ff6ac1;
+  --snazzy-cyan: #9aedfe;
+  --snazzy-white: #f1f1f0;
+
+  /* ANSI Colors - Bright */
+  --snazzy-bright-black: #686868;
+  --snazzy-bright-red: #ff5c57;
+  --snazzy-bright-green: #5af78e;
+  --snazzy-bright-yellow: #f3f99d;
+  --snazzy-bright-blue: #57c7ff;
+  --snazzy-bright-magenta: #ff6ac1;
+  --snazzy-bright-cyan: #9aedfe;
+  --snazzy-bright-white: #eff0eb;
+
+  /* JSON Syntax Colors */
+  --json-key: #ff6ac1;        /* magenta for keys */
+  --json-string: #5af78e;     /* green for strings */
+  --json-number: #f3f99d;     /* yellow for numbers */
+  --json-boolean: #57c7ff;    /* blue for booleans */
+  --json-null: #686868;       /* bright black for null */
+  --json-punctuation: #eff0eb; /* white for punctuation */
+
+  /* Terminal Window Chrome */
+  --window-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  --window-border-radius: 8px;
+  --traffic-light-size: 12px;
+  --traffic-light-spacing: 8px;
+
+  /* Layout */
+  --max-width-desktop: 900px;
+  --desktop-width-percent: 80%;
+  --mobile-padding: 0;
+  --desktop-padding: 20px;
+}
+
+/* ===================================
+   Global Styles
+   =================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  height: 100%;
+}
+
+body {
+  font-family: Menlo, Monaco, 'Courier New', monospace;
+  background-color: var(--snazzy-current-line);
+  color: var(--snazzy-fg);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--mobile-padding);
+}
+
+/* ===================================
+   Terminal Window Chrome
+   =================================== */
+
+.terminal-window {
+  background-color: var(--snazzy-bg);
+  border-radius: var(--window-border-radius);
+  box-shadow: var(--window-shadow);
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* macOS Traffic Light Buttons */
+.window-controls {
+  background-color: #1e1f28;
+  padding: 10px 12px;
+  display: flex;
+  gap: var(--traffic-light-spacing);
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.traffic-light {
+  width: var(--traffic-light-size);
+  height: var(--traffic-light-size);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.traffic-light.close {
+  background-color: #ff5f56;
+  background: linear-gradient(135deg, #ff5f56 0%, #e0443e 100%);
+}
+
+.traffic-light.minimize {
+  background-color: #ffbd2e;
+  background: linear-gradient(135deg, #ffbd2e 0%, #dea123 100%);
+}
+
+.traffic-light.maximize {
+  background-color: #27c93f;
+  background: linear-gradient(135deg, #27c93f 0%, #1dad2f 100%);
+}
+
+.window-title {
+  flex: 1;
+  text-align: center;
+  color: var(--snazzy-fg);
+  font-size: 13px;
+  opacity: 0.7;
+  user-select: none;
+}
+
+/* Terminal Content Area */
+.terminal-content {
+  padding: 20px;
+  overflow-y: auto;
+  height: 600px;
+}
+
+/* ===================================
+   Starship-style Prompt
+   =================================== */
+
+.prompt {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.prompt-segment {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 8px;
+}
+
+.prompt-icon {
+  margin-right: 4px;
+}
+
+.prompt-user {
+  color: var(--snazzy-cyan);
+  font-weight: bold;
+}
+
+.prompt-at,
+.prompt-separator {
+  color: var(--snazzy-fg);
+  margin: 0 4px;
+}
+
+.prompt-host {
+  color: var(--snazzy-green);
+  font-weight: bold;
+}
+
+.prompt-path {
+  color: var(--snazzy-blue);
+}
+
+.prompt-git {
+  color: var(--snazzy-magenta);
+}
+
+.prompt-symbol {
+  color: var(--snazzy-bright-green);
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+.prompt-arrow {
+  color: var(--snazzy-bright-cyan);
+  margin: 0 6px;
+}
+
+/* ===================================
+   Terminal Output
+   =================================== */
+
+.output-line {
+  margin: 4px 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.command {
+  color: var(--snazzy-fg);
+  display: inline;
+}
+
+/* ===================================
+   JSON Syntax Highlighting
+   =================================== */
+
+.json-key {
+  color: var(--json-key);
+  font-weight: 500;
+}
+
+.json-string {
+  color: var(--json-string);
+}
+
+.json-number {
+  color: var(--json-number);
+}
+
+.json-boolean {
+  color: var(--json-boolean);
+  font-weight: 500;
+}
+
+.json-null {
+  color: var(--json-null);
+  font-style: italic;
+}
+
+.json-punctuation {
+  color: var(--json-punctuation);
+}
+
+.json-brace,
+.json-bracket {
+  color: var(--snazzy-bright-white);
+  font-weight: bold;
+}
+
+.json-colon {
+  color: var(--snazzy-fg);
+  margin: 0 4px;
+}
+
+.json-comma {
+  color: var(--snazzy-fg);
+}
+
+/* ===================================
+   Blinking Cursor Animation
+   =================================== */
+
+.cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1.2em;
+  background-color: var(--snazzy-fg);
+  animation: blink 1s step-end infinite;
+  vertical-align: text-bottom;
+  margin-left: 0;
+}
+
+.cursor-block {
+  display: inline-block;
+  background-color: var(--snazzy-fg);
+  color: var(--snazzy-bg);
+  padding: 0 2px;
+  animation: blink 1s step-end infinite;
+}
+
+.cursor-underline {
+  display: inline-block;
+  border-bottom: 2px solid var(--snazzy-fg);
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0;
+  }
+}
+
+/* Alternative smooth blink */
+@keyframes blink-smooth {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.cursor-smooth {
+  animation: blink-smooth 1.2s ease-in-out infinite;
+}
+
+/* ===================================
+   Terminal Text Styles
+   =================================== */
+
+.text-bold {
+  font-weight: bold;
+}
+
+.text-dim {
+  opacity: 0.6;
+}
+
+.text-italic {
+  font-style: italic;
+}
+
+.text-underline {
+  text-decoration: underline;
+}
+
+/* ANSI Color Classes */
+.text-black { color: var(--snazzy-black); }
+.text-red { color: var(--snazzy-red); }
+.text-green { color: var(--snazzy-green); }
+.text-yellow { color: var(--snazzy-yellow); }
+.text-blue { color: var(--snazzy-blue); }
+.text-magenta { color: var(--snazzy-magenta); }
+.text-cyan { color: var(--snazzy-cyan); }
+.text-white { color: var(--snazzy-white); }
+
+.text-bright-black { color: var(--snazzy-bright-black); }
+.text-bright-red { color: var(--snazzy-bright-red); }
+.text-bright-green { color: var(--snazzy-bright-green); }
+.text-bright-yellow { color: var(--snazzy-bright-yellow); }
+.text-bright-blue { color: var(--snazzy-bright-blue); }
+.text-bright-magenta { color: var(--snazzy-bright-magenta); }
+.text-bright-cyan { color: var(--snazzy-bright-cyan); }
+.text-bright-white { color: var(--snazzy-bright-white); }
+
+/* Background Colors */
+.bg-black { background-color: var(--snazzy-black); }
+.bg-red { background-color: var(--snazzy-red); }
+.bg-green { background-color: var(--snazzy-green); }
+.bg-yellow { background-color: var(--snazzy-yellow); }
+.bg-blue { background-color: var(--snazzy-blue); }
+.bg-magenta { background-color: var(--snazzy-magenta); }
+.bg-cyan { background-color: var(--snazzy-cyan); }
+.bg-white { background-color: var(--snazzy-white); }
+
+/* ===================================
+   Links & Interactive Elements
+   =================================== */
+
+a {
+  color: var(--snazzy-cyan);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--snazzy-bright-cyan);
+  text-decoration-style: solid;
+}
+
+a:visited {
+  color: var(--snazzy-magenta);
+}
+
+/* ===================================
+   Selection Highlighting
+   =================================== */
+
+::selection {
+  background-color: var(--snazzy-selection);
+  color: var(--snazzy-bright-white);
+}
+
+::-moz-selection {
+  background-color: var(--snazzy-selection);
+  color: var(--snazzy-bright-white);
+}
+
+/* ===================================
+   Scrollbar Styling
+   =================================== */
+
+.terminal-content::-webkit-scrollbar {
+  width: 10px;
+}
+
+.terminal-content::-webkit-scrollbar-track {
+  background: var(--snazzy-black);
+}
+
+.terminal-content::-webkit-scrollbar-thumb {
+  background: var(--snazzy-current-line);
+  border-radius: 5px;
+}
+
+.terminal-content::-webkit-scrollbar-thumb:hover {
+  background: var(--snazzy-bright-black);
+}
+
+/* ===================================
+   Responsive Design
+   =================================== */
+
+/* Desktop: Centered, 80% width, max 900px */
+@media (min-width: 768px) {
+  body {
+    padding: var(--desktop-padding);
+  }
+
+  .terminal-window {
+    width: var(--desktop-width-percent);
+    max-width: var(--max-width-desktop);
+  }
+}
+
+/* Tablet */
+@media (min-width: 481px) and (max-width: 767px) {
+  body {
+    padding: 10px;
+  }
+
+  .terminal-window {
+    width: 95%;
+  }
+
+  .terminal-content {
+    padding: 15px;
+  }
+}
+
+/* Mobile: Full width */
+@media (max-width: 480px) {
+  body {
+    padding: 0;
+    align-items: flex-start;
+  }
+
+  .terminal-window {
+    border-radius: 0;
+    min-height: 100vh;
+  }
+
+  .window-controls {
+    border-radius: 0;
+  }
+
+  .terminal-content {
+    padding: 15px;
+    height: calc(100vh - 50px);
+  }
+
+  .prompt {
+    font-size: 14px;
+  }
+
+  .output-line {
+    font-size: 14px;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 320px) {
+  .terminal-content {
+    padding: 10px;
+  }
+
+  .prompt,
+  .output-line {
+    font-size: 12px;
+  }
+
+  .traffic-light {
+    width: 10px;
+    height: 10px;
+  }
+}
+
+/* ===================================
+   Terminal Input Styling
+   =================================== */
+
+#terminal-input {
+  color: var(--snazzy-fg);
+  display: inline-block;
+  min-width: 1px;
+  white-space: pre;
+}
+
+.error {
+  color: var(--snazzy-red);
+}
+
+.hint {
+  color: var(--snazzy-bright-black);
+}
+
+/* Terminal waiting state - make it clear it's tappable */
+body.terminal-waiting {
+  cursor: pointer;
+}
+
+body.terminal-waiting .terminal-window {
+  cursor: pointer;
+}
+
+.help {
+  color: var(--snazzy-fg);
+}
+
+/* ASCII Art Banner with pink-to-purple gradient */
+.ascii-banner {
+  background: linear-gradient(90deg, #ff6ac1 0%, #9d4edd 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-align: left;
+  line-height: 1.2;
+  margin: 20px 0;
+  font-weight: bold;
+  filter: drop-shadow(0 0 10px rgba(157, 78, 221, 0.3));
+}
+
+.ascii-banner pre {
+  margin: 0;
+  display: inline-block;
+}
+
+/* ===================================
+   Utility Classes
+   =================================== */
+
+.hidden {
+  display: none;
+}
+
+.visible {
+  display: block;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.mb-1 { margin-bottom: 0.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+.mb-3 { margin-bottom: 1.5rem; }
+.mb-4 { margin-bottom: 2rem; }
+
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mt-4 { margin-top: 2rem; }
+
+/* ===================================
+   Print Styles
+   =================================== */
+
+@media print {
+  body {
+    background-color: white;
+  }
+
+  .terminal-window {
+    box-shadow: none;
+  }
+
+  .window-controls {
+    display: none;
+  }
+
+  .cursor {
+    animation: none;
+    opacity: 0;
+  }
+}

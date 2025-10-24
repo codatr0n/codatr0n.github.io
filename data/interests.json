@@ -1,0 +1,84 @@
+{
+    "categories": [
+        {
+            "category": "💡 Technology & Innovation",
+            "items": [
+                {
+                    "name": "🤖 AI Agents & LLMs",
+                    "description": "Exploring ChatGPT, Claude, Gemini and building agents with MCP servers"
+                },
+                {
+                    "name": "⚡ AI-Driven Development",
+                    "description": "Using AI tools to accelerate development and prototyping"
+                },
+                {
+                    "name": "🎯 Context Engineering",
+                    "description": "Crafting effective prompts and context for LLM applications"
+                },
+                {
+                    "name": "📊 Conversational Analytics",
+                    "description": "Analyzing and optimizing AI-powered conversational interfaces"
+                },
+                {
+                    "name": "🏗️ Infrastructure as Code",
+                    "description": "Working with Terraform and Docker for cloud deployments"
+                }
+            ]
+        },
+        {
+            "category": "🔧 Homelab & Tech Tinkering",
+            "items": [
+                {
+                    "name": "🖥️ Homelab",
+                    "description": "Running servers on repurposed computers and second-hand networking gear"
+                },
+                {
+                    "name": "🐧 Linux & Open Source",
+                    "description": "Embracing the penguin life and living free of proprietary software"
+                },
+                {
+                    "name": "❄️ NixOS & Declarative Systems",
+                    "description": "Learning the declarative lifestyle—because mutable state is so 2010"
+                },
+                {
+                    "name": "🔒 Online Privacy",
+                    "description": "Self-hosting services and exploring privacy-focused technologies"
+                },
+                {
+                    "name": "8️⃣ n8n Automation",
+                    "description": "Building workflows and automations with n8n"
+                }
+            ]
+        },
+        {
+            "category": "🎵 Music & Audio",
+            "items": [
+                {
+                    "name": "🎹 AI Music Production",
+                    "description": "Creating music with AI-powered tools and generators"
+                },
+                {
+                    "name": "💿 Vinyl Records",
+                    "description": "Collecting and spinning house, disco, and 80s music on vinyl"
+                },
+                {
+                    "name": "🎧 DJing",
+                    "description": "Former DJ with passion for electronic music and mixing"
+                }
+            ]
+        },
+        {
+            "category": "🎮 Gaming & Leisure",
+            "items": [
+                {
+                    "name": "🕹️ Retro Gaming",
+                    "description": "Playing classic games, especially Pokemon series"
+                },
+                {
+                    "name": "🏊 Swimming",
+                    "description": "Regular swimming for fitness and relaxation"
+                }
+            ]
+        }
+    ]
+}

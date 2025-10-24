@@ -1,0 +1,111 @@
+{
+    "experience": [
+        {
+            "company": "🏢 Dentsu Denmark",
+            "role": "💡 Innovation Development Director",
+            "duration": {
+                "start": "2025-05",
+                "end": "present"
+            },
+            "description": "Leading hands-on technical development of fast-moving, forward-thinking solutions at the heart of innovation strategy. Specializing in rapidly building proof-of-concepts with short time-to-market goals, then scaling them into robust, high-performance systems within the Google Cloud ecosystem.",
+            "technologies": [
+                "🐍 Python",
+                "☁️ Google Cloud Platform",
+                "🤖 AI Agents",
+                "🧠 LLMs",
+                "💬 ChatGPT",
+                "🎯 Claude",
+                "✨ Gemini",
+                "🔌 MCP Servers"
+            ],
+            "highlights": [
+                "🏗️ Architecting, coding, and delivering cutting-edge solutions using Python and cloud-native tools",
+                "🎯 Translating strategic innovation goals into scalable technical products in collaboration with BI and Software Engineering teams",
+                "🔭 Scouting and integrating emerging tech to unlock business value and client growth"
+            ]
+        },
+        {
+            "company": "🏢 Dentsu Denmark",
+            "role": "👨‍💼 Head of Development",
+            "duration": {
+                "start": "2022-09",
+                "end": "2025-04"
+            },
+            "description": "Led a team of 8 developers building marketing data solutions in Python and Google Cloud.",
+            "technologies": [
+                "🐍 Python",
+                "☁️ Google Cloud Platform",
+                "📊 BigQuery",
+                "⚡ Cloud Functions",
+                "🚀 Cloud Run",
+                "👥 Team Leadership"
+            ],
+            "highlights": [
+                "👥 Built and managed high-performing development team",
+                "📈 Delivered scalable marketing data solutions for enterprise clients",
+                "✅ Established best practices for cloud-native development"
+            ]
+        },
+        {
+            "company": "🏢 Dentsu Denmark",
+            "role": "🏗️ Technology Solutions Architect",
+            "duration": {
+                "start": "2020-02",
+                "end": "2022-08"
+            },
+            "description": "Built Dentsu's Google Cloud offering, creating data pipelines for dashboards and insights.",
+            "technologies": [
+                "☁️ Google Cloud Platform",
+                "📊 BigQuery",
+                "⚡ Data Pipelines",
+                "🐍 Python",
+                "📈 Data Studio"
+            ],
+            "highlights": [
+                "🌱 Established Google Cloud practice from the ground up",
+                "🏗️ Architected scalable data pipelines for client analytics",
+                "📊 Created foundation for data-driven marketing insights"
+            ]
+        },
+        {
+            "company": "📰 Benjamin Media",
+            "role": "💻 Digital Solutions Specialist",
+            "duration": {
+                "start": "2019-08",
+                "end": "2020-02"
+            },
+            "description": "Developed commercial solutions, ad server templates, dashboards, troubleshooting and implementing custom tracking setups, technical integrations.",
+            "technologies": [
+                "📊 Google Ad Manager",
+                "📈 Google Data Studio",
+                "📊 Google Analytics",
+                "💾 Google BigQuery",
+                "💻 JavaScript"
+            ],
+            "highlights": [
+                "🔧 Built custom tracking and technical integrations for digital campaigns",
+                "📊 Developed dashboards and reporting solutions using Google 360 products"
+            ]
+        },
+        {
+            "company": "📰 Benjamin Media",
+            "role": "👨‍💼 Head of AdOperations",
+            "duration": {
+                "start": "2016-06",
+                "end": "2019-08"
+            },
+            "description": "Led team of Ad Ops specialists overseeing all activities related to trafficking, optimizing and reporting on direct sales campaigns and subscription sales through owned media. Drove programmatic development within Bonnier Publications and Benjamin Media.",
+            "technologies": [
+                "📊 Google DFP (DoubleClick for Publishers)",
+                "📡 Cxense Emediate",
+                "💰 Header Bidding",
+                "📈 Programmatic Advertising"
+            ],
+            "highlights": [
+                "🚀 Migrated 60+ websites from Cxense Emediate to Google DFP",
+                "💡 Implemented Header Bidding to programmatic stack",
+                "🔄 Participated in change management of growing digital department"
+            ]
+        }
+    ]
+}

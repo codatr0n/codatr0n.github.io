@@ -1,0 +1,23 @@
+{
+    "name": "Erik Møiniche-Kiebe",
+    "title": "💡 Innovation Development Director",
+    "location": "📍 Ringsted, Denmark",
+    "bio": "Passionate technologist with 20 years in digital advertising, thriving at the intersection of code and innovation. Currently exploring AI and agents to drive new opportunities. My heart is with Python 🐍 and Google Cloud ☁️ — I'd rather be hands-on with technology than just managing it.",
+    "yearsOfExperience": 20,
+    "skills": [
+        "☁️ Google Cloud Platform (BigQuery, Cloud Functions, Cloud Run)",
+        "🐍 Python",
+        "🏗️ Terraform",
+        "🐳 Docker",
+        "🤖 LLMs & AI Agents (ChatGPT, Claude, Gemini)",
+        "🔌 MCP Servers",
+        "⚡ Data Pipelines",
+        "💻 HTML/CSS/JavaScript",
+        "📊 Digital Marketing",
+        "⚙️ Automation & Process Optimization",
+        "🚀 Rapid Prototyping",
+        "💼 Business Value Creation"
+    ],
+    "availability": "✨ open to opportunities",
+    "timezone": "🕐 Europe/Copenhagen"
+}
